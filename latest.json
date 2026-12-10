@@ -1,11 +1,11 @@
 {
-  "version": "0.3.3",
-  "sha256": "ea44a2c086ba045c9c3fe2a116e4e72d9f89cd174855046968331b72a69d8f50",
-  "size": 197105619,
-  "notes": "Search tab: find meme clips with sound and GIFs and drop them into your edit, or paste a video link. Group clips and captions (Ctrl+G). Close gaps button (G) and auto close on delete. Fixed: Remove green screen made the preview go blank.",
+  "version": "0.3.4",
+  "sha256": "feaeae8b8ac6ab7a6a3c7bf9fa6677b76db72b37ba8e5171651d41cc1c1f6b14",
+  "size": 197193281,
+  "notes": "Drag a box on the timeline to select clips. Grouped clips now move together without shrinking. Captions fade in and out smoothly. AI Assist can now animate: orbit a clip around another like a thought bubble, float, shake, bounce, pulse, spin, slide, pop, or follow a path.",
   "parts": [
-    "releases/0.3.3/Cutloom-Setup-0.3.3.exe.part00",
-    "releases/0.3.3/Cutloom-Setup-0.3.3.exe.part01",
-    "releases/0.3.3/Cutloom-Setup-0.3.3.exe.part02"
+    "releases/0.3.4/Cutloom-Setup-0.3.4.exe.part00",
+    "releases/0.3.4/Cutloom-Setup-0.3.4.exe.part01",
+    "releases/0.3.4/Cutloom-Setup-0.3.4.exe.part02"
   ]
 }
