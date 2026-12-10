@@ -1,0 +1,22 @@
+Cutloom
+Copyright (c) 2026 the Cutloom author (GitHub: Stony72). All rights reserved.
+
+This software, including its code, name, logo, design and bundled assets, is
+proprietary. You may download and install the official Cutloom installer from
+https://github.com/Stony72/cutloom-releases and use it on your own computers.
+
+You may NOT, without written permission from the copyright holder:
+  - copy, redistribute, re-upload, sell, rent or sublicense Cutloom or any part of it;
+  - modify, decompile, unpack, disassemble or reverse engineer it, except where the
+    law expressly allows this despite this restriction;
+  - use its code, name, logo or design in another product, or publish a renamed or
+    rebranded copy of it.
+
+Videos you make with Cutloom belong to you.
+
+Cutloom includes third-party open-source components (such as Electron, FFmpeg and
+React) under their own licenses. Those licenses apply to those components only.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+USE OF THE SOFTWARE.
