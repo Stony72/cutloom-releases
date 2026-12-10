@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "sha256": "19d75a1a30e832c5bdad995e9a72656ae31b8b11ef73f061ebef22a7f5855fe8",
-  "size": 196890647,
-  "notes": "Auto Clips (rush mode): one button in AI Assist turns a long video into finished, edited Shorts.\nAI edits it for me: jump cuts on pauses, key words coloured in the captions, pop-up emojis, punch-in zooms and an AI hook title.\nUses your F8 markers first when the video has them.",
+  "version": "0.3.1",
+  "sha256": "64d3ede0f516f101982931f312d263d3d75d7a376e50b22d67297cec7972a2b8",
+  "size": 197112531,
+  "notes": "Auto Clips redone: pick Shorts (60s-3min) and/or 10-20 min videos and how many. Smart framing (cam on top, game below; no more black bars). Hook card, Anton captions with purple key words, sound effects, flash, cold open, FOLLOW + LIKE, titles and hashtags file, chapters for long videos.",
   "parts": [
-    "releases/0.3.0/Cutloom-Setup-0.3.0.exe.part00",
-    "releases/0.3.0/Cutloom-Setup-0.3.0.exe.part01",
-    "releases/0.3.0/Cutloom-Setup-0.3.0.exe.part02"
+    "releases/0.3.1/Cutloom-Setup-0.3.1.exe.part00",
+    "releases/0.3.1/Cutloom-Setup-0.3.1.exe.part01",
+    "releases/0.3.1/Cutloom-Setup-0.3.1.exe.part02"
   ]
 }
