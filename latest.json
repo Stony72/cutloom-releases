@@ -1,10 +1,10 @@
 {
-  "version": "0.2.6",
-  "sha256": "268e7bb301164410bc9083a5a292fe356a78cf61d4d9254f34020ff2dde6dcc9",
-  "size": 185166277,
-  "notes": "Right-click menus on clips and media: cut, copy, paste, duplicate, split, delete.\nSeparate audio: each audio track of your recording (Game, Mic, Discord...) goes on its own track, linked to the video.\nRemove or restore a clip's audio.\nShortcuts: Ctrl+C / Ctrl+X / Ctrl+V / Ctrl+D.",
+  "version": "0.2.7",
+  "sha256": "0b01d64052e68cd3722967264019c2c70466be432b224ef20306239d944bed28",
+  "size": 185122039,
+  "notes": "Recordings with several audio tracks are separated automatically when you add them (Settings to turn off).\nSeparated tracks are named (Game, Mic, Discord...) and only track 1 plays at first, so nothing doubles up.\nVolume slider on every track.\nEmpty tracks shrink so more fits on screen.\nTells you when a file has only 1 audio track, with the OBS fix.",
   "parts": [
-    "releases/0.2.6/Cutloom-Setup-0.2.6.exe.part00",
-    "releases/0.2.6/Cutloom-Setup-0.2.6.exe.part01"
+    "releases/0.2.7/Cutloom-Setup-0.2.7.exe.part00",
+    "releases/0.2.7/Cutloom-Setup-0.2.7.exe.part01"
   ]
 }
