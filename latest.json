@@ -1,10 +1,10 @@
 {
-  "version": "0.2.7",
-  "sha256": "0b01d64052e68cd3722967264019c2c70466be432b224ef20306239d944bed28",
-  "size": 185122039,
-  "notes": "Recordings with several audio tracks are separated automatically when you add them (Settings to turn off).\nSeparated tracks are named (Game, Mic, Discord...) and only track 1 plays at first, so nothing doubles up.\nVolume slider on every track.\nEmpty tracks shrink so more fits on screen.\nTells you when a file has only 1 audio track, with the OBS fix.",
+  "version": "0.2.8",
+  "sha256": "2daccd8f69cffe096c511b3cf91b8842d62382e96b9d5d3bd0345dcec9ae0083",
+  "size": 185132369,
+  "notes": "Webcam looks: one-click Clean & Sharp, Warm Glow, Low-light fix and more, plus Auto-fix brightness & color, Warmth and Sharpen sliders.\nMic cleanup: right-click your mic track, Clean up voice (removes noise, hum, clicks; evens levels).\nCut pauses based only on your mic track.\nChat-safe: bleep or mute swear words in one click (AI Assist), captions get starred.\nWatermark your @handle on exports.\nAutosave every 30s and restore after a crash; Recent projects menu.\nPress ? for shortcuts; quick tour on first run.",
   "parts": [
-    "releases/0.2.7/Cutloom-Setup-0.2.7.exe.part00",
-    "releases/0.2.7/Cutloom-Setup-0.2.7.exe.part01"
+    "releases/0.2.8/Cutloom-Setup-0.2.8.exe.part00",
+    "releases/0.2.8/Cutloom-Setup-0.2.8.exe.part01"
   ]
 }
