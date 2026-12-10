@@ -1,10 +1,11 @@
 {
-  "version": "0.2.8",
-  "sha256": "2daccd8f69cffe096c511b3cf91b8842d62382e96b9d5d3bd0345dcec9ae0083",
-  "size": 185132369,
-  "notes": "Webcam looks: one-click Clean & Sharp, Warm Glow, Low-light fix and more, plus Auto-fix brightness & color, Warmth and Sharpen sliders.\nMic cleanup: right-click your mic track, Clean up voice (removes noise, hum, clicks; evens levels).\nCut pauses based only on your mic track.\nChat-safe: bleep or mute swear words in one click (AI Assist), captions get starred.\nWatermark your @handle on exports.\nAutosave every 30s and restore after a crash; Recent projects menu.\nPress ? for shortcuts; quick tour on first run.",
+  "version": "0.2.9",
+  "sha256": "bfd99c7deb93a79ebc535c335dd5d61db9ae69ad52490fd0b0b430e2133c72aa",
+  "size": 196861987,
+  "notes": "Facecam / VTuber layout for Shorts: mark your cam once, it goes on top with gameplay below.\nOBS moment markers: press your OBS marker hotkey while playing; they show as yellow flags and 'Use my markers' turns them into clips.\nThumbnail maker: frame + big text + your cam, saves a 1280x720 JPG.\nBatch Shorts: queue several VODs and get a folder of Shorts for each (keeps the PC awake).\nRemove background (no green screen): right-click your cam clip.",
   "parts": [
-    "releases/0.2.8/Cutloom-Setup-0.2.8.exe.part00",
-    "releases/0.2.8/Cutloom-Setup-0.2.8.exe.part01"
+    "releases/0.2.9/Cutloom-Setup-0.2.9.exe.part00",
+    "releases/0.2.9/Cutloom-Setup-0.2.9.exe.part01",
+    "releases/0.2.9/Cutloom-Setup-0.2.9.exe.part02"
   ]
 }
