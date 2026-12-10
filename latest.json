@@ -1,0 +1,10 @@
+{
+  "version": "0.2.5",
+  "sha256": "579d2a63373d9c024d9a4106e9d70bdc97632c55871664478e214bd93467e41b",
+  "size": 185124749,
+  "notes": "VOD to Shorts in one click, animated captions, export presets with volume leveling and music ducking, smooth preview for long videos, built-in updates.",
+  "parts": [
+    "releases/0.2.5/Cutloom-Setup-0.2.5.exe.part00",
+    "releases/0.2.5/Cutloom-Setup-0.2.5.exe.part01"
+  ]
+}
