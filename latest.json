@@ -1,11 +1,11 @@
 {
-  "version": "0.3.2",
-  "sha256": "4892dac6bc370411d5acd0fcac299e9da3a88472e65992b6afb302e7afae9e91",
-  "size": 197137251,
-  "notes": "Meme pop-ups from your own pack: green-screen reaction clips and stamps picked by mood and dropped on the big moments (green removed automatically), pack emojis, royalty-free sounds from your SFX pack. New \"Remove green screen\" switch in the Inspector.",
+  "version": "0.3.3",
+  "sha256": "ea44a2c086ba045c9c3fe2a116e4e72d9f89cd174855046968331b72a69d8f50",
+  "size": 197105619,
+  "notes": "Search tab: find meme clips with sound and GIFs and drop them into your edit, or paste a video link. Group clips and captions (Ctrl+G). Close gaps button (G) and auto close on delete. Fixed: Remove green screen made the preview go blank.",
   "parts": [
-    "releases/0.3.2/Cutloom-Setup-0.3.2.exe.part00",
-    "releases/0.3.2/Cutloom-Setup-0.3.2.exe.part01",
-    "releases/0.3.2/Cutloom-Setup-0.3.2.exe.part02"
+    "releases/0.3.3/Cutloom-Setup-0.3.3.exe.part00",
+    "releases/0.3.3/Cutloom-Setup-0.3.3.exe.part01",
+    "releases/0.3.3/Cutloom-Setup-0.3.3.exe.part02"
   ]
 }
