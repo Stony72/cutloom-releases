@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
-  "sha256": "bfd99c7deb93a79ebc535c335dd5d61db9ae69ad52490fd0b0b430e2133c72aa",
-  "size": 196861987,
-  "notes": "Facecam / VTuber layout for Shorts: mark your cam once, it goes on top with gameplay below.\nOBS moment markers: press your OBS marker hotkey while playing; they show as yellow flags and 'Use my markers' turns them into clips.\nThumbnail maker: frame + big text + your cam, saves a 1280x720 JPG.\nBatch Shorts: queue several VODs and get a folder of Shorts for each (keeps the PC awake).\nRemove background (no green screen): right-click your cam clip.",
+  "version": "0.3.0",
+  "sha256": "19d75a1a30e832c5bdad995e9a72656ae31b8b11ef73f061ebef22a7f5855fe8",
+  "size": 196890647,
+  "notes": "Auto Clips (rush mode): one button in AI Assist turns a long video into finished, edited Shorts.\nAI edits it for me: jump cuts on pauses, key words coloured in the captions, pop-up emojis, punch-in zooms and an AI hook title.\nUses your F8 markers first when the video has them.",
   "parts": [
-    "releases/0.2.9/Cutloom-Setup-0.2.9.exe.part00",
-    "releases/0.2.9/Cutloom-Setup-0.2.9.exe.part01",
-    "releases/0.2.9/Cutloom-Setup-0.2.9.exe.part02"
+    "releases/0.3.0/Cutloom-Setup-0.3.0.exe.part00",
+    "releases/0.3.0/Cutloom-Setup-0.3.0.exe.part01",
+    "releases/0.3.0/Cutloom-Setup-0.3.0.exe.part02"
   ]
 }
