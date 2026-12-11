@@ -1,11 +1,11 @@
 {
-  "version": "0.3.6",
-  "sha256": "70282ea90f120a43eb05ba74d9d2e8438abfbf878f50984f225c7621ef3556c9",
-  "size": 201369508,
-  "notes": "GPU clip effects: Disintegrate into dust, Dissolve, Melt, Materialize, Pixelate, Wave. Explode now blasts the clip itself apart, Shatter breaks it into real glass shards, Burn burns its edges away. Works on videos, pictures and captions, and exports match the preview.",
+  "version": "0.3.7",
+  "sha256": "35712e2ad17385b566814ad023ce8c9f2afffeb2e8f60661d793c3b237b66698",
+  "size": 201396876,
+  "notes": "AI Assist can now see your video: it looks at frames of the timeline before editing, then checks its own result and fixes what's off. New Hype Edit and Meme Edit buttons, and style recipes (hype, meme, cinematic, TikTok, tutorial).",
   "parts": [
-    "releases/0.3.6/Cutloom-Setup-0.3.6.exe.part00",
-    "releases/0.3.6/Cutloom-Setup-0.3.6.exe.part01",
-    "releases/0.3.6/Cutloom-Setup-0.3.6.exe.part02"
+    "releases/0.3.7/Cutloom-Setup-0.3.7.exe.part00",
+    "releases/0.3.7/Cutloom-Setup-0.3.7.exe.part01",
+    "releases/0.3.7/Cutloom-Setup-0.3.7.exe.part02"
   ]
 }
