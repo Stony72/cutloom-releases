@@ -1,11 +1,11 @@
 {
-  "version": "0.3.4",
-  "sha256": "feaeae8b8ac6ab7a6a3c7bf9fa6677b76db72b37ba8e5171651d41cc1c1f6b14",
-  "size": 197193281,
-  "notes": "Drag a box on the timeline to select clips. Grouped clips now move together without shrinking. Captions fade in and out smoothly. AI Assist can now animate: orbit a clip around another like a thought bubble, float, shake, bounce, pulse, spin, slide, pop, or follow a path.",
+  "version": "0.3.5",
+  "sha256": "8e0e341e16ec9faa7121683347d8a58eac5c1464fb9f84f1d2fca2109af6dcae",
+  "size": 201373172,
+  "notes": "Effects: explode, poof, vanish, shatter, zap, impact, burn, plus sparks, smoke, fire, confetti, glitch and flash, all with sound (Inspector > Effects, or ask AI Assist). New transitions: whip pan, flash, spin, zoom blur, glitch. Add your own effect packs with Effects folder.",
   "parts": [
-    "releases/0.3.4/Cutloom-Setup-0.3.4.exe.part00",
-    "releases/0.3.4/Cutloom-Setup-0.3.4.exe.part01",
-    "releases/0.3.4/Cutloom-Setup-0.3.4.exe.part02"
+    "releases/0.3.5/Cutloom-Setup-0.3.5.exe.part00",
+    "releases/0.3.5/Cutloom-Setup-0.3.5.exe.part01",
+    "releases/0.3.5/Cutloom-Setup-0.3.5.exe.part02"
   ]
 }
