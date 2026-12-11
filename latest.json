@@ -1,11 +1,11 @@
 {
-  "version": "0.3.7",
-  "sha256": "35712e2ad17385b566814ad023ce8c9f2afffeb2e8f60661d793c3b237b66698",
-  "size": 201396876,
-  "notes": "AI Assist can now see your video: it looks at frames of the timeline before editing, then checks its own result and fixes what's off. New Hype Edit and Meme Edit buttons, and style recipes (hype, meme, cinematic, TikTok, tutorial).",
+  "version": "0.3.8",
+  "sha256": "a5dd5b42cee63ac1ba22a053e9c603b6008a2294f0fa8a2af813946f79ecf475",
+  "size": 201373522,
+  "notes": "Free local vision AI: Settings > AI Providers > Local AI > Download vision model (Qwen3-VL). The free AI can now see your video and check its own edits, with no key and no cost.",
   "parts": [
-    "releases/0.3.7/Cutloom-Setup-0.3.7.exe.part00",
-    "releases/0.3.7/Cutloom-Setup-0.3.7.exe.part01",
-    "releases/0.3.7/Cutloom-Setup-0.3.7.exe.part02"
+    "releases/0.3.8/Cutloom-Setup-0.3.8.exe.part00",
+    "releases/0.3.8/Cutloom-Setup-0.3.8.exe.part01",
+    "releases/0.3.8/Cutloom-Setup-0.3.8.exe.part02"
   ]
 }
