@@ -1,11 +1,11 @@
 {
-  "version": "0.3.5",
-  "sha256": "8e0e341e16ec9faa7121683347d8a58eac5c1464fb9f84f1d2fca2109af6dcae",
-  "size": 201373172,
-  "notes": "Effects: explode, poof, vanish, shatter, zap, impact, burn, plus sparks, smoke, fire, confetti, glitch and flash, all with sound (Inspector > Effects, or ask AI Assist). New transitions: whip pan, flash, spin, zoom blur, glitch. Add your own effect packs with Effects folder.",
+  "version": "0.3.6",
+  "sha256": "70282ea90f120a43eb05ba74d9d2e8438abfbf878f50984f225c7621ef3556c9",
+  "size": 201369508,
+  "notes": "GPU clip effects: Disintegrate into dust, Dissolve, Melt, Materialize, Pixelate, Wave. Explode now blasts the clip itself apart, Shatter breaks it into real glass shards, Burn burns its edges away. Works on videos, pictures and captions, and exports match the preview.",
   "parts": [
-    "releases/0.3.5/Cutloom-Setup-0.3.5.exe.part00",
-    "releases/0.3.5/Cutloom-Setup-0.3.5.exe.part01",
-    "releases/0.3.5/Cutloom-Setup-0.3.5.exe.part02"
+    "releases/0.3.6/Cutloom-Setup-0.3.6.exe.part00",
+    "releases/0.3.6/Cutloom-Setup-0.3.6.exe.part01",
+    "releases/0.3.6/Cutloom-Setup-0.3.6.exe.part02"
   ]
 }
